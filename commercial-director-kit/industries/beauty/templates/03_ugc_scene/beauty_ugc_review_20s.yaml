@@ -1,0 +1,89 @@
+version: '5.0'
+structure_id: testimonial
+template_id: beauty_ugc_review_20s
+name: 同光看细节｜近距离实测（20秒）
+industry: beauty
+viewer_moment: 担心滤镜改变真实观感
+communication_goal: 同光、同位置留足观察时间
+select_when: 有授权演示、标准试色或上手资料，想回答可见效果问题
+if_missing: 无授权原话时改用 problem_solution 的五段问答顺序，用画外说明替代第一人称。没有本人原话用观察式解说。无使用资料转 beauty_pain_solution_20s 包装问答
+creative_motif: 同一只手、同一台面、同一光线，开头提问结尾同条件回看
+copy_example: 一笔，停下来看看。
+short_edit: 先删复述，不压缩或跳剪真实演示
+total_duration_sec: 20.0
+default_aspect_ratio: '9:16'
+recommended_styles:
+- beauty_soft_editorial
+- beauty_dewy_clean
+pacing_curve: 问题在手上 → 核对版本 → 连续演示 → 给足观察 → 回到选择
+shots:
+- shot_id: 1
+  time_range: 0.0–3.0 秒
+  duration_sec: 3.0
+  narrative_goal: 问题在手上
+  material_slot: 实拍演示起点
+  camera_movement: 肩后近景固定
+  visual_guidance: 手背放在桌面定位线旁，提出一个关于延展或表面光泽的问题
+  lighting_and_texture: 保留纹理，白平衡固定
+  sfx_cue: 原声提问后短停
+  vo_max_chars: 9
+  overlay_text_slot: 疑问词
+  transition: 沿指尖切产品
+  alternative: 静物试板版以板边作定位线
+  beat: question
+- shot_id: 2
+  time_range: 3.0–7.0 秒
+  duration_sec: 4.0
+  narrative_goal: 核对版本
+  material_slot: 实物正面及编号
+  camera_movement: 平视近景固定
+  visual_guidance: 手把对应款放在定位线另一边，清楚留出色号或品名
+  lighting_and_texture: 正面柔补，背景不染色
+  sfx_cue: 报出本次展示款
+  vo_max_chars: 11
+  overlay_text_slot: 核准版本
+  transition: 按位置切回手背
+  alternative: 静图并置包装和样张
+  beat: context
+- shot_id: 3
+  time_range: 7.0–11.5 秒
+  duration_sec: 4.5
+  narrative_goal: 连续演示
+  material_slot: 同款完整动作
+  camera_movement: 俯视特写固定
+  visual_guidance: 从落笔到停笔只走一遍，不隐去中间补涂，起点留在画内
+  lighting_and_texture: 5500K参考白光，曝光固定
+  sfx_cue: 保留摩擦声，讲解停一拍
+  vo_max_chars: 8
+  overlay_text_slot: null
+  transition: 笔离开再切
+  alternative: 只有结果图标注静态展示，不称连续实测
+  beat: evidence
+- shot_id: 4
+  time_range: 11.5–16.0 秒
+  duration_sec: 4.5
+  narrative_goal: 给足观察
+  material_slot: 同光实拍或标准图
+  camera_movement: 近景固定
+  visual_guidance: 同一位置停看覆盖边缘和底色，仅描述眼前能辨认的差异
+  lighting_and_texture: 上镜光位和肤色不变
+  sfx_cue: 授权原话或客观描述
+  vo_max_chars: 11
+  overlay_text_slot: 展示条件
+  transition: 回答结束切同款
+  alternative: 不同光线的资料不互比，单独展示一张
+  beat: answer
+- shot_id: 5
+  time_range: 16.0–20.0 秒
+  duration_sec: 4.0
+  narrative_goal: 回到选择
+  material_slot: 商品正面
+  camera_movement: 中近景固定
+  visual_guidance: 商品对齐定位线，展示对象与版本一一对应
+  lighting_and_texture: 产品原色，手离开字标
+  sfx_cue: 结尾一句指向已展示部位
+  vo_max_chars: 9
+  overlay_text_slot: 品牌与款号
+  transition: 静止留名
+  alternative: 无对应色号只报品名
+  beat: close

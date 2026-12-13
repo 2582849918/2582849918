@@ -1,0 +1,88 @@
+version: '5.0'
+structure_id: sensory_impact
+template_id: spicy_crave_15s
+name: 夜里这一口｜香辣纹理（15秒）
+industry: snacks
+viewer_moment: 晚饭后想选有味道的一口
+communication_goal: 用真实表面和口味标签决定是否合意
+select_when: 已证实香辣口味，有实物表面依据，想表现夜间食欲
+if_missing: 无实物用 binge_share_15s。红包装不能证明红油或辣度
+creative_motif: 一小束光从桌沿经过食物，落回袋面口味名
+copy_example: 灯一开，想吃辣。
+short_edit: 开灯直接见包装，省略筷子镜
+total_duration_sec: 15.0
+default_aspect_ratio: '9:16'
+recommended_styles:
+- warm_appetizing_night
+pacing_curve: 灯刚亮 → 报出口味 → 看得见的调味 → 一口的距离 → 落在袋面
+shots:
+- shot_id: 1
+  time_range: 0.0–2.0 秒
+  duration_sec: 2.0
+  narrative_goal: 灯刚亮
+  material_slot: 创作夜桌与实物
+  camera_movement: 低机位特写固定
+  visual_guidance: 灯亮起一角，食物边缘先进入光区，后景保持暗
+  lighting_and_texture: 暖灯只染桌面，食物中性补光
+  sfx_cue: 开灯啪声后空一拍
+  vo_max_chars: 0
+  overlay_text_slot: null
+  transition: 同一光区切袋面
+  alternative: 食物静图只取边缘
+  beat: signal
+- shot_id: 2
+  time_range: 2.0–4.5 秒
+  duration_sec: 2.5
+  narrative_goal: 报出口味
+  material_slot: 包装正面
+  camera_movement: 平视近景
+  visual_guidance: 正面在灯下，先读商标再读辣味名称
+  lighting_and_texture: 避开亮膜白斑
+  sfx_cue: 低鼓进入，给口味让位
+  vo_max_chars: 5
+  overlay_text_slot: 核准口味
+  transition: 顺字下方水平线切食物
+  alternative: 未标辣度不加等级
+  beat: identify
+- shot_id: 3
+  time_range: 4.5–8.0 秒
+  duration_sec: 3.5
+  narrative_goal: 看得见的调味
+  material_slot: 表面细节
+  camera_movement: 微距沿纹理横移
+  visual_guidance: 若有油膜，光点沿褶皱断续出现，停在调味附着处
+  lighting_and_texture: 低侧光控制油面亮点
+  sfx_cue: 一串轻沙锤依次变弱
+  vo_max_chars: 6
+  overlay_text_slot: null
+  transition: 光点落定切碟沿
+  alternative: 干粉版只看粉粒与棱边，撤掉液体声
+  beat: proof
+- shot_id: 4
+  time_range: 8.0–11.5 秒
+  duration_sec: 3.5
+  narrative_goal: 一口的距离
+  material_slot: 食物实拍
+  camera_movement: 侧近景固定
+  visual_guidance: 筷尖夹起一件，短停看清边缘，越过碟沿离画
+  lighting_and_texture: 后景暖点固定，筷子不挡主体
+  sfx_cue: 筷碰碟一声，鼓点恢复
+  vo_max_chars: 8
+  overlay_text_slot: 夜间情境句
+  transition: 筷子离框切留白
+  alternative: 无动作改为盘沿一件与袋面同框
+  beat: observe
+- shot_id: 5
+  time_range: 11.5–15.0 秒
+  duration_sec: 3.5
+  narrative_goal: 落在袋面
+  material_slot: 包装正面
+  camera_movement: 正面固定
+  visual_guidance: 暗桌只亮一块，包装与第一镜光区对齐
+  lighting_and_texture: 商标留白不染橙
+  sfx_cue: 开灯声以轻击回响
+  vo_max_chars: 7
+  overlay_text_slot: 品牌与口味
+  transition: 灯保持亮，停版
+  alternative: 无口味文案只留品牌
+  beat: echo

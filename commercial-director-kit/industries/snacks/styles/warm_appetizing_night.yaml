@@ -1,0 +1,12 @@
+version: '5.0'
+style_id: warm_appetizing_night
+name: 一盏灯的夜桌
+suitable_for: 夜宵、分享、夹心、礼物
+palette: 深木、米色和一点琥珀，屏幕冷光只在墙面
+light: 左后暖灯给环境，前方中性柔补留食物本色
+material: 油面只留零星亮点，巧克力保留深棕，纸盒避开橙色偏染
+composition: 暗处留房间，亮区交给一盘一袋，手从画外短暂入镜
+sound: 低鼓与短弦避开袋声、筷声，尾音回房间底声
+typography: 浅米字置于暗侧，别盖食物
+avoid: 无依据不加热气、熔化或红油
+voice_chars_per_sec: 3.6

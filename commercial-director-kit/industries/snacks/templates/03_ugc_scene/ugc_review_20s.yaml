@@ -1,0 +1,89 @@
+version: '5.0'
+structure_id: testimonial
+template_id: ugc_review_20s
+name: 掰开给你看｜实物问答（20秒）
+industry: snacks
+viewer_moment: 下单前只想问清一件事
+communication_goal: 同款实物在一句问答中提供依据
+select_when: 购买前有一个具体疑问，能用切面、规格或试吃回答
+if_missing: 无授权原话时改用 problem_solution 的五段问答顺序，用画外说明替代第一人称。无人用画外问答，无试吃原话改成客观演示。只有包装时回答认款问题
+creative_motif: 开场问的是哪一点，结尾就指回哪一点
+copy_example: 掰开看看？
+short_edit: 先删重复解释，切面至少留一次完整观察
+total_duration_sec: 20.0
+default_aspect_ratio: '9:16'
+recommended_styles:
+- daylight_desk
+- high_key_studio
+pacing_curve: 先问 → 报身份 → 给证据 → 说清限制 → 帮人选
+shots:
+- shot_id: 1
+  time_range: 0.0–3.0 秒
+  duration_sec: 3.0
+  narrative_goal: 先问
+  material_slot: 可证实的购买疑问
+  camera_movement: 桌面近景直视
+  visual_guidance: 单件零食靠近画面，切面仍在下沿外
+  lighting_and_texture: 同侧窗光，保持桌面本色
+  sfx_cue: 一句短问后停顿
+  vo_max_chars: 9
+  overlay_text_slot: 问题关键词
+  transition: 抬手切正面
+  alternative: 问怎样认出口味，露袋角
+  beat: question
+- shot_id: 2
+  time_range: 3.0–7.0 秒
+  duration_sec: 4.0
+  narrative_goal: 报身份
+  material_slot: 包装正面
+  camera_movement: 中近景固定
+  visual_guidance: 人物把包装放到镜头前，指尖落在品名旁边
+  lighting_and_texture: 人物退焦，袋面不闪
+  sfx_cue: 回答先报品名，环境声不断
+  vo_max_chars: 11
+  overlay_text_slot: 品名
+  transition: 手离开切细节
+  alternative: 用正面静图配画外说明
+  beat: context
+- shot_id: 3
+  time_range: 7.0–11.5 秒
+  duration_sec: 4.5
+  narrative_goal: 给证据
+  material_slot: 切面或原片
+  camera_movement: 俯视特写固定
+  visual_guidance: 同一件掰成两半，断口朝上，停一秒让人看
+  lighting_and_texture: 柔光照进凹处
+  sfx_cue: 动作瞬间停说，保留原声
+  vo_max_chars: 8
+  overlay_text_slot: null
+  transition: 断面同位置切近
+  alternative: 有静图展示切面，没有就放大可读口味字
+  beat: evidence
+- shot_id: 4
+  time_range: 11.5–16.0 秒
+  duration_sec: 4.5
+  narrative_goal: 说清限制
+  material_slot: 授权体验或可见信息
+  camera_movement: 近景单向微推
+  visual_guidance: 回到问题所在的细节，原话与能看见的部位对齐
+  lighting_and_texture: 锁定与上镜一致的亮度
+  sfx_cue: 原声先行，音乐垫底
+  vo_max_chars: 12
+  overlay_text_slot: 有依据的回答
+  transition: 说完留气口切整袋
+  alternative: 用“看这里”引到可见标签，不加试吃反应
+  beat: answer
+- shot_id: 5
+  time_range: 16.0–20.0 秒
+  duration_sec: 4.0
+  narrative_goal: 帮人选
+  material_slot: 包装正面
+  camera_movement: 平视固定
+  visual_guidance: 包装停在手边，问题里的识别点与品名同框
+  lighting_and_texture: 桌面降低亮度
+  sfx_cue: 用一句选择提示收尾
+  vo_max_chars: 9
+  overlay_text_slot: 认款提示
+  transition: 持稳结束
+  alternative: 静物与一句画外答复
+  beat: close

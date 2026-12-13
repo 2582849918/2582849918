@@ -1,0 +1,40 @@
+version: '5.0'
+industry_id: snacks
+name: 零食
+aliases:
+- snack
+subjects:
+- 脆片
+- 饼干
+- 巧克力
+- 糖果
+- 坚果
+- 辣味零食
+- 礼盒
+marketing_goals:
+- 口感展示
+- 日常分享
+- 标签解读
+- 礼赠选择
+recommended_durations_sec:
+- 15
+- 20
+- 30
+recommended_structures:
+- emotional_story
+- immersive_journey
+- lifestyle
+- problem_solution
+- reveal
+- sensory_impact
+- testimonial
+recommended_styles:
+- trendy_pop
+- warm_lifestyle
+- documentary
+defaults:
+  aspect_ratio: '9:16'
+  voiceover_chars_per_sec: 3.8
+industry_skill: SKILL.md
+validation_rules: rules.yaml
+demo_example: examples/snack.md

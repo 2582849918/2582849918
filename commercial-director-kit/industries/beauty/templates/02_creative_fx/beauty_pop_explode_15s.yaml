@@ -1,0 +1,103 @@
+version: '5.0'
+structure_id: reveal
+template_id: beauty_pop_explode_15s
+name: 这一笔认出你｜彩妆辨色（15秒）
+industry: beauty
+viewer_moment: 分清不同款或找到某一支
+communication_goal: 试色与已核色号配对，单图认外壳
+select_when: 有核准试色时表现色号，单图可走外壳图形版
+if_missing: 没有对应实物色样就全片只用包材几何图案，撤掉膏体、刷声和色号推断
+creative_motif: 一道笔触带出色号，单图版用纸带描出外壳折角
+copy_example: 记住这个角。
+short_edit: 减少纸景与节拍，优先保留辨色停顿
+total_duration_sec: 15.0
+default_aspect_ratio: '9:16'
+recommended_styles:
+- beauty_trendy_pop
+- beauty_dewy_clean
+pacing_curve: 一笔起势 → 报出身份 → 完成笔触 → 留足辨色 → 把色与款连上 → 回收笔形
+shots:
+- shot_id: 1
+  time_range: 0.0–1.8 秒
+  duration_sec: 1.8
+  narrative_goal: 一笔起势
+  material_slot: 核准试色动作
+  camera_movement: 微距固定
+  visual_guidance: 刷头落下，留一道真实起笔边缘
+  lighting_and_texture: 中性柔光，皮肤底色不漂
+  sfx_cue: 刷毛轻触，重拍留空
+  vo_max_chars: 0
+  overlay_text_slot: null
+  transition: 笔触角度接外壳
+  alternative: 纸带沿包装角落折一下，换折纸声
+  beat: clue
+- shot_id: 2
+  time_range: 1.8–3.8 秒
+  duration_sec: 2.0
+  narrative_goal: 报出身份
+  material_slot: 包装正面
+  camera_movement: 平视固定
+  visual_guidance: 外壳对准上一镜方向，包装全名短停
+  lighting_and_texture: 背景色块与商品隔开
+  sfx_cue: 低鼓接住折角
+  vo_max_chars: 4
+  overlay_text_slot: 系列名
+  transition: 沿外壳长边切
+  alternative: 只给外壳不补开合
+  beat: identify
+- shot_id: 3
+  time_range: 3.8–6.0 秒
+  duration_sec: 2.2
+  narrative_goal: 完成笔触
+  material_slot: 同款试色片段
+  camera_movement: 近景沿笔触跟移
+  visual_guidance: 刷头单向走完一笔，保留起止厚薄，不来回加深
+  lighting_and_texture: 固定白平衡，光斑避开色面
+  sfx_cue: 刷过声延长到笔尾
+  vo_max_chars: 0
+  overlay_text_slot: null
+  transition: 离开时切俯视
+  alternative: 纸带沿外框铺开，换纸滑声
+  beat: unfold
+- shot_id: 4
+  time_range: 6.0–9.0 秒
+  duration_sec: 3.0
+  narrative_goal: 留足辨色
+  material_slot: 标准试色图与色号
+  camera_movement: 俯视固定
+  visual_guidance: 试色旁保留原始底色和核准色号，不跨肤色比较
+  lighting_and_texture: 5500K中性参考，灰卡校对
+  sfx_cue: 音乐稀疏，留读字时间
+  vo_max_chars: 6
+  overlay_text_slot: 核准色号
+  transition: 按色号标签位置切
+  alternative: 只看外壳印记，花字换品名
+  beat: meaning
+- shot_id: 5
+  time_range: 9.0–12.0 秒
+  duration_sec: 3.0
+  narrative_goal: 把色与款连上
+  material_slot: 实物与核准色样
+  camera_movement: 正视近景固定
+  visual_guidance: 一支与一条样色成对，字标与编号在同一阅读线
+  lighting_and_texture: 样色区域不受背景色反射
+  sfx_cue: 两次点音对应两处信息
+  vo_max_chars: 5
+  overlay_text_slot: null
+  transition: 图形向边缘让位
+  alternative: 一支与一条纸带成对，不标色名
+  beat: meaning
+- shot_id: 6
+  time_range: 12.0–15.0 秒
+  duration_sec: 3.0
+  narrative_goal: 回收笔形
+  material_slot: 包装正面
+  camera_movement: 正视固定
+  visual_guidance: 独立包装占中，起笔形状退到背景边缘
+  lighting_and_texture: 正面颜色中性，边缘分离
+  sfx_cue: 两拍收束
+  vo_max_chars: 5
+  overlay_text_slot: 品牌识别句
+  transition: 最后一拍留画
+  alternative: 以开场纸带做折角边框
+  beat: resolve

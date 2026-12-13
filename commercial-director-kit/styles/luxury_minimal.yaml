@@ -1,0 +1,12 @@
+version: '5.0'
+style_id: luxury_minimal
+name: 克制留白
+suitable_for: 品牌形象与设计细节
+palette: 一种低饱和底色配一处识别色
+light: 大柔光定形，窄光只照关键边缘
+material: 保留光洁和粗糙面的实际差别
+composition: 中轴或偏心二选一，动线止于留白
+sound: 低弦与一次可辨动作音，停顿长于重拍
+typography: 细黑体或衬线字，字形需可读
+avoid: 不凭空加金属、珠宝和昂贵布景
+voice_chars_per_sec: 3.3

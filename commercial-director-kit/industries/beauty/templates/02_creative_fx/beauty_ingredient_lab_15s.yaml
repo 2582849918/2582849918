@@ -1,0 +1,89 @@
+version: '5.0'
+structure_id: problem_solution
+template_id: beauty_ingredient_lab_15s
+name: 把名字读清楚｜成分说明（15秒）
+industry: beauty
+viewer_moment: 会翻成分表的人想核对一项信息
+communication_goal: 把确切名称与对应款放在一起
+select_when: 有对应版本的成分记录，希望让用户记住一个真实成分
+if_missing: 无可靠成分表改包材片。不从原料推成品功效，不画进入皮肤的过程
+creative_motif: 以书签和阅读线串联成分原文与商品
+copy_example: 你找的是这一行吗？
+short_edit: 先删书签动作，保留成分全称和必要限定
+total_duration_sec: 15.0
+default_aspect_ratio: '9:16'
+recommended_styles:
+- beauty_dewy_clean
+- beauty_soft_editorial
+pacing_curve: 问一个词 → 标明对象 → 完整读出 → 回到实物 → 留一个记忆
+shots:
+- shot_id: 1
+  time_range: 0.0–2.4 秒
+  duration_sec: 2.4
+  narrative_goal: 问一个词
+  material_slot: 核准成分名称
+  camera_movement: 俯拍近景固定
+  visual_guidance: 透明书签划过空白排版区，到第一行停下
+  lighting_and_texture: 白底留清楚灰边
+  sfx_cue: 书签轻落，问句先入
+  vo_max_chars: 6
+  overlay_text_slot: 短问题
+  transition: 直边接产品轮廓
+  alternative: 长名称放到第三镜完整展示
+  beat: question
+- shot_id: 2
+  time_range: 2.4–5.4 秒
+  duration_sec: 3.0
+  narrative_goal: 标明对象
+  material_slot: 包装正面
+  camera_movement: 正视近景缓拉
+  visual_guidance: 书签边与瓶侧平行，同款全名和规格区同时清楚
+  lighting_and_texture: 中性面光压住反射
+  sfx_cue: 清晰报品名
+  vo_max_chars: 7
+  overlay_text_slot: 品名
+  transition: 沿书签切获准文字
+  alternative: 多版本只露当前一款
+  beat: subject
+- shot_id: 3
+  time_range: 5.4–8.8 秒
+  duration_sec: 3.4
+  narrative_goal: 完整读出
+  material_slot: 产品资料对应页
+  camera_movement: 俯视固定
+  visual_guidance: 核准原词独立排在书签旁，全称一次出现，不截断限定词
+  lighting_and_texture: 均匀亮底，高对比字区
+  sfx_cue: 只读事实，音乐降下
+  vo_max_chars: 9
+  overlay_text_slot: 完整成分名
+  transition: 书签末端切同色底板
+  alternative: 字长则并用下镜时长，取消重复口播
+  beat: demonstrate
+- shot_id: 4
+  time_range: 8.8–12.0 秒
+  duration_sec: 3.2
+  narrative_goal: 回到实物
+  material_slot: 同款料体或包装
+  camera_movement: 中近景轻移
+  visual_guidance: 书签停在台面一边，成品在另一边，彼此无溶解或渗入动作
+  lighting_and_texture: 中性柔光保留真实外观
+  sfx_cue: 一声纸响再接和弦
+  vo_max_chars: 7
+  overlay_text_slot: null
+  transition: 书签退出切定版
+  alternative: 无料体用完整包装，不拍实验装置
+  beat: interpret
+- shot_id: 5
+  time_range: 12.0–15.0 秒
+  duration_sec: 3.0
+  narrative_goal: 留一个记忆
+  material_slot: 包装正面
+  camera_movement: 固定正面
+  visual_guidance: 背景只余书签轮廓，产品与一行核准信息分开
+  lighting_and_texture: 正面曝光延续
+  sfx_cue: 短音停顿后收束
+  vo_max_chars: 5
+  overlay_text_slot: 品牌或核准原句
+  transition: 静止结束
+  alternative: 无空间只留品名
+  beat: decision

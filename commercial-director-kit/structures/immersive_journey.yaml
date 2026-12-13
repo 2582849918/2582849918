@@ -1,0 +1,21 @@
+version: '5.0'
+structure_id: immersive_journey
+name: 沉浸体验
+select_when: 需要观众沿真实或明确演绎的空间逐步进入
+avoid: 路线不明时用并列意象并明确地点变化
+beats:
+- role: invite
+  purpose: 留一个入口和未知线索
+  duration_ratio: 0.15
+- role: enter
+  purpose: 建立方位和尺度
+  duration_ratio: 0.2
+- role: discover
+  purpose: 沿路径发现独有细节
+  duration_ratio: 0.3
+- role: peak
+  purpose: 在停留点完成体验
+  duration_ratio: 0.2
+- role: resolve
+  purpose: 视角拉开或回到入口
+  duration_ratio: 0.15

@@ -1,0 +1,89 @@
+version: '5.0'
+structure_id: emotional_story
+template_id: binge_share_15s
+name: 给你留个位｜双人分享（15秒）
+industry: snacks
+viewer_moment: 两个人正在等同一集开场
+communication_goal: 用两个位置交代分享动机
+select_when: 居家共看场景，想表达陪伴，只有包装也可写
+if_missing: 没有分享装依据就拍递过去的动作，不说分量。无人用两只坐垫
+creative_motif: 左右两处空位，商品从偏左来到正中
+copy_example: 等你，一起看。
+short_edit: 保留空位和递接，删重复全景
+total_duration_sec: 15.0
+default_aspect_ratio: '9:16'
+recommended_styles:
+- warm_appetizing_night
+- daylight_desk
+pacing_curve: 等谁来 → 先看主角 → 递过去 → 一起看 → 位置正好
+shots:
+- shot_id: 1
+  time_range: 0.0–2.2 秒
+  duration_sec: 2.2
+  narrative_goal: 等谁来
+  material_slot: 创作客厅
+  camera_movement: 沙发视角中景固定
+  visual_guidance: 左边坐垫下陷，右边空着，遥控器指向画外
+  lighting_and_texture: 暖桌灯，墙边一小块冷光
+  sfx_cue: 暂停键一声，室内安静
+  vo_max_chars: 5
+  overlay_text_slot: 一句邀请
+  transition: 沿遥控器方向切
+  alternative: 两个坐垫间留空，屏外一声门响
+  beat: absence
+- shot_id: 2
+  time_range: 2.2–5.2 秒
+  duration_sec: 3.0
+  narrative_goal: 先看主角
+  material_slot: 包装正面
+  camera_movement: 桌面平视近景
+  visual_guidance: 一袋放在左侧，右边留出相同宽度的空位
+  lighting_and_texture: 正面补光避开彩色屏光
+  sfx_cue: 两拍低音从左侧起
+  vo_max_chars: 6
+  overlay_text_slot: 口味名
+  transition: 保持方向切近
+  alternative: 单图用左右光区
+  beat: anchor
+- shot_id: 3
+  time_range: 5.2–8.8 秒
+  duration_sec: 3.6
+  narrative_goal: 递过去
+  material_slot: 同款递接实拍
+  camera_movement: 手部近景固定
+  visual_guidance: 左手递出，右手接住袋角，品牌面朝外
+  lighting_and_texture: 侧灯保留接触阴影
+  sfx_cue: 音乐让开袋角摩擦声
+  vo_max_chars: 0
+  overlay_text_slot: null
+  transition: 接住那刻切宽
+  alternative: 包装不动，第二束灯照亮右侧坐垫，换开关声
+  beat: choice
+- shot_id: 4
+  time_range: 8.8–12.0 秒
+  duration_sec: 3.2
+  narrative_goal: 一起看
+  material_slot: 客厅与商品
+  camera_movement: 中景缓退
+  visual_guidance: 两边坐垫都有人，商品在中间，屏幕光同时掠过后墙
+  lighting_and_texture: 人只留肩部轮廓
+  sfx_cue: 两声笑意后接播放键
+  vo_max_chars: 8
+  overlay_text_slot: 陪伴短句
+  transition: 按下切回桌面
+  alternative: 空镜用两盏灯同时亮，不加人声
+  beat: response
+- shot_id: 5
+  time_range: 12.0–15.0 秒
+  duration_sec: 3.0
+  narrative_goal: 位置正好
+  material_slot: 包装正面
+  camera_movement: 正视固定
+  visual_guidance: 包装居中，两侧暖光对称，遥控器虚在前景
+  lighting_and_texture: 正面清晰不染色
+  sfx_cue: 播放键接片尾两拍
+  vo_max_chars: 6
+  overlay_text_slot: 品牌邀请
+  transition: 留品牌结束
+  alternative: 去掉遥控器只留双光区
+  beat: return

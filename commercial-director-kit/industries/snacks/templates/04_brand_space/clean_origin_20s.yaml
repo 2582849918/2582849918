@@ -1,0 +1,89 @@
+version: '5.0'
+structure_id: problem_solution
+template_id: clean_origin_20s
+name: 沿着标签看｜配料与来源（20秒）
+industry: snacks
+viewer_moment: 希望自己读懂标签再挑选
+communication_goal: 可回看的原文比一串评价有用
+select_when: 能从标签、资料页核对至少一条配料、工艺或产地信息
+if_missing: 无来源依据只讲配料。只有包装正面转 pop_explode_15s 或工位版
+creative_motif: 一条阅读线从标签移到证据，再回到同一行
+copy_example: 这一行，读给你听。
+short_edit: 去掉现场旁证，不剪短限定条件
+total_duration_sec: 20.0
+default_aspect_ratio: '9:16'
+recommended_styles:
+- high_key_studio
+- daylight_desk
+pacing_curve: 提出问题 → 先对款 → 读出一行 → 给一件旁证 → 指回购买线索
+shots:
+- shot_id: 1
+  time_range: 0.0–3.5 秒
+  duration_sec: 3.5
+  narrative_goal: 提出问题
+  material_slot: 标签照片或核准资料
+  camera_movement: 俯视近景固定
+  visual_guidance: 纸边露出配料栏开头，停在观众会找的词之前
+  lighting_and_texture: 斜光只落纸边
+  sfx_cue: 翻页声和一个短问
+  vo_max_chars: 8
+  overlay_text_slot: 问题
+  transition: 沿纸边切正面
+  alternative: 无背标用独立文字卡，不伪造背标
+  beat: question
+- shot_id: 2
+  time_range: 3.5–7.5 秒
+  duration_sec: 4.0
+  narrative_goal: 先对款
+  material_slot: 包装正面
+  camera_movement: 平视缓拉
+  visual_guidance: 全名和口味一起出现，让人确定正在读哪一款
+  lighting_and_texture: 中性光，反光避开字标
+  sfx_cue: 低音提琴一拍
+  vo_max_chars: 10
+  overlay_text_slot: 产品全名
+  transition: 以口味字切到证据
+  alternative: 多款只留资料对应款
+  beat: subject
+- shot_id: 3
+  time_range: 7.5–11.5 秒
+  duration_sec: 4.0
+  narrative_goal: 读出一行
+  material_slot: 标签原文或资料页
+  camera_movement: 近景横移
+  visual_guidance: 阅读线移至获准短语即停，保留相邻限定词
+  lighting_and_texture: 均匀照明保持可读
+  sfx_cue: 慢读原句，取消鼓点
+  vo_max_chars: 10
+  overlay_text_slot: 原文摘录
+  transition: 同词切到实物
+  alternative: 无展示授权用可公开的核准短句排字
+  beat: demonstrate
+- shot_id: 4
+  time_range: 11.5–16.0 秒
+  duration_sec: 4.5
+  narrative_goal: 给一件旁证
+  material_slot: 实物或同批次产地实拍
+  camera_movement: 中景固定
+  visual_guidance: 按真实影像展示对应工序一个动作，保留现场尺度
+  lighting_and_texture: 跟随现场光向
+  sfx_cue: 现场底声先入，旁白补条件
+  vo_max_chars: 11
+  overlay_text_slot: 可核验范围
+  transition: 动作停点切正面
+  alternative: 缺现场只展示已证实单品与标签，不拍农场
+  beat: interpret
+- shot_id: 5
+  time_range: 16.0–20.0 秒
+  duration_sec: 4.0
+  narrative_goal: 指回购买线索
+  material_slot: 包装正面
+  camera_movement: 正面固定
+  visual_guidance: 纸边成为下方一条细线，品名和核准信息分开排
+  lighting_and_texture: 浅背景隔开品牌色
+  sfx_cue: 翻页声回归
+  vo_max_chars: 8
+  overlay_text_slot: 核准信息或品名
+  transition: 短句读完再结束
+  alternative: 无足够阅读时间仅保留品名
+  beat: decision

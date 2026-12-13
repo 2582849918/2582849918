@@ -1,0 +1,89 @@
+version: '5.0'
+structure_id: emotional_story
+template_id: giftbox_unbox_20s
+name: 一人挑一款｜分享礼盒（20秒）
+industry: snacks
+viewer_moment: 送给一家人，关心如何分着选
+communication_goal: 让人一眼看清组合关系或礼赠对象
+select_when: 已知是礼盒，想说明送给谁、里面怎么选
+if_missing: 无内托图转闭盒递礼，未知数量不列件数，陈设不算赠品
+creative_motif: 盒盖矩形变为分格再变成一张留言卡
+copy_example: 你先挑。
+short_edit: 保留闭盒识别与内托全貌，缩短分取
+total_duration_sec: 20.0
+default_aspect_ratio: '9:16'
+recommended_styles:
+- daylight_desk
+- warm_appetizing_night
+pacing_curve: 送给谁 → 礼盒亮相 → 看见选择 → 分给谁 → 留下心意
+shots:
+- shot_id: 1
+  time_range: 0.0–3.5 秒
+  duration_sec: 3.5
+  narrative_goal: 送给谁
+  material_slot: 创作卡片与礼盒
+  camera_movement: 俯视局部固定
+  visual_guidance: 一张桌面留言卡露出空白，盒角沿卡片长边入画
+  lighting_and_texture: 柔暖侧光显出纸纹
+  sfx_cue: 笔尖划一下，短问入场
+  vo_max_chars: 7
+  overlay_text_slot: 收礼时刻
+  transition: 卡边接盒边
+  alternative: 不拍卡片改用矩形窗影
+  beat: absence
+- shot_id: 2
+  time_range: 3.5–7.5 秒
+  duration_sec: 4.0
+  narrative_goal: 礼盒亮相
+  material_slot: 闭盒正面
+  camera_movement: 略俯全景缓退
+  visual_guidance: 完整盒面与边角露出，手停在边缘外
+  lighting_and_texture: 大面积柔光显印花
+  sfx_cue: 轻弦展开
+  vo_max_chars: 8
+  overlay_text_slot: 系列名
+  transition: 盒边对齐切内景
+  alternative: 仅正面用垂直俯视
+  beat: anchor
+- shot_id: 3
+  time_range: 7.5–11.5 秒
+  duration_sec: 4.0
+  narrative_goal: 看见选择
+  material_slot: 同款内托或开盒片段
+  camera_movement: 俯视固定
+  visual_guidance: 盖离开后保留完整布局，从左到右能辨识分区
+  lighting_and_texture: 柔光填进分隔暗处
+  sfx_cue: 按真实开合声落拍
+  vo_max_chars: 10
+  overlay_text_slot: 核准组合
+  transition: 沿分格线切单件
+  alternative: 闭盒版沿印花走一遍，改纸面摩擦声
+  beat: choice
+- shot_id: 4
+  time_range: 11.5–16.0 秒
+  duration_sec: 4.5
+  narrative_goal: 分给谁
+  material_slot: 已确认单件与人物
+  camera_movement: 近景固定
+  visual_guidance: 不同方向的手各选一件，第二只手稍晚入画
+  lighting_and_texture: 保持上镜光向和余量
+  sfx_cue: 两个取放音错开
+  vo_max_chars: 10
+  overlay_text_slot: 一句分享邀请
+  transition: 最后一件离框切卡片
+  alternative: 闭盒版两侧手交接整盒，无人改双席静物
+  beat: response
+- shot_id: 5
+  time_range: 16.0–20.0 秒
+  duration_sec: 4.0
+  narrative_goal: 留下心意
+  material_slot: 盒面正面
+  camera_movement: 俯视固定
+  visual_guidance: 独立闭盒定版，留言卡与盒面错开一个角
+  lighting_and_texture: 边缘亮线与开场同向
+  sfx_cue: 笔落在桌面，和弦收束
+  vo_max_chars: 7
+  overlay_text_slot: 祝福与品牌
+  transition: 停版结束
+  alternative: 用矩形字区代卡片
+  beat: return

@@ -1,0 +1,21 @@
+version: '5.0'
+structure_id: emotional_story
+name: 情绪故事
+select_when: 人物关系或期待发生变化
+avoid: 不借无关反应镜头制造感动
+beats:
+- role: absence
+  purpose: 留下一个待填补的位置
+  duration_ratio: 0.15
+- role: anchor
+  purpose: 出现改变关系的物件或人
+  duration_ratio: 0.2
+- role: choice
+  purpose: 一个小动作完成选择
+  duration_ratio: 0.25
+- role: response
+  purpose: 看到对方或环境的回应
+  duration_ratio: 0.22
+- role: return
+  purpose: 回到开场交代改变
+  duration_ratio: 0.18

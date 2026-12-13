@@ -1,0 +1,89 @@
+version: '5.0'
+structure_id: sensory_impact
+template_id: crunch_sensory_15s
+name: 这一声，听见了｜酥脆断面（15秒）
+industry: snacks
+viewer_moment: 在货架前凭声音选脆片
+communication_goal: 一声断裂对应一处真实薄边
+select_when: 想让人隔屏听见酥脆，已有脆性质地和断面依据
+if_missing: 仅包装改用 pop_explode_15s。只有断面静图就从裂纹切入，不编造断裂过程
+creative_motif: 裂纹斜线接包装斜线，干脆的一响在片尾变成两拍
+copy_example: 听，这一下。
+short_edit: 缩短桌面段，保留第一次脆响和断面停留
+total_duration_sec: 15.0
+default_aspect_ratio: '9:16'
+recommended_styles:
+- high_key_studio
+- warm_appetizing_night
+pacing_curve: 先听后看 → 认出哪一袋 → 给出脆的证据 → 把一口放回生活 → 声音签名
+shots:
+- shot_id: 1
+  time_range: 0.0–2.0 秒
+  duration_sec: 2.0
+  narrative_goal: 先听后看
+  material_slot: 断开动作实拍
+  camera_movement: 微距定机
+  visual_guidance: 两端稍分，裂口从中心走到边沿，第一粒碎屑落出画面
+  lighting_and_texture: 侧后硬光描亮裂口
+  sfx_cue: 空出0.2秒，断点一声短响
+  vo_max_chars: 0
+  overlay_text_slot: null
+  transition: 沿裂口方向切到袋面图形
+  alternative: 用已有断面裁切配一声木击
+  beat: signal
+- shot_id: 2
+  time_range: 2.0–4.8 秒
+  duration_sec: 2.8
+  narrative_goal: 认出哪一袋
+  material_slot: 包装正面
+  camera_movement: 近景缓拉
+  visual_guidance: 从图形同位置退到完整商标，封边也进入画面
+  lighting_and_texture: 袋面柔光压反光
+  sfx_cue: 短响尾音转两拍轻鼓
+  vo_max_chars: 6
+  overlay_text_slot: 口味名
+  transition: 沿印刷图形轮廓接实物
+  alternative: 没有对应图形就直接全貌硬切
+  beat: identify
+- shot_id: 3
+  time_range: 4.8–8.2 秒
+  duration_sec: 3.4
+  narrative_goal: 给出脆的证据
+  material_slot: 真实断面
+  camera_movement: 侧面极近景横移
+  visual_guidance: 焦点沿断口掠过，停在一处可辨的层次或孔隙
+  lighting_and_texture: 贴面低侧光留细阴影
+  sfx_cue: 撤鼓，留下细碎落点
+  vo_max_chars: 0
+  overlay_text_slot: null
+  transition: 最后一粒落下切桌面
+  alternative: 无碎屑就用静止断口与瞬间静音
+  beat: proof
+- shot_id: 4
+  time_range: 8.2–11.8 秒
+  duration_sec: 3.6
+  narrative_goal: 把一口放回生活
+  material_slot: 实物与包装
+  camera_movement: 俯视固定
+  visual_guidance: 一片停在袋边，手从右取走，桌面留出同形空位
+  lighting_and_texture: 同侧窗光，阴影朝左
+  sfx_cue: 取走时袋边擦响，两拍恢复
+  vo_max_chars: 9
+  overlay_text_slot: 情境短句
+  transition: 空位切入独立陈列
+  alternative: 无人时改拍一片和袋口同框
+  beat: observe
+- shot_id: 5
+  time_range: 11.8–15.0 秒
+  duration_sec: 3.2
+  narrative_goal: 声音签名
+  material_slot: 包装正面
+  camera_movement: 平视固定
+  visual_guidance: 独立整袋立在原来空位，斜线落在开场裂口方向
+  lighting_and_texture: 正面补亮，封边一线白
+  sfx_cue: 两下木击，最后半秒静止
+  vo_max_chars: 7
+  overlay_text_slot: 品牌收句
+  transition: 标志停稳结束
+  alternative: 无斜线就用袋边作匹配
+  beat: echo

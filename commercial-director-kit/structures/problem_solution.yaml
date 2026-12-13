@@ -1,0 +1,21 @@
+version: '5.0'
+structure_id: problem_solution
+name: 问题解决
+select_when: 受众有可被具体证据回答的疑问
+avoid: 没有能支持答案的证据就缩小问题
+beats:
+- role: question
+  purpose: 用一个短问锁定疑虑
+  duration_ratio: 0.15
+- role: subject
+  purpose: 核对适用对象
+  duration_ratio: 0.2
+- role: demonstrate
+  purpose: 呈现关键证据
+  duration_ratio: 0.25
+- role: interpret
+  purpose: 解释能看清的结果与边界
+  duration_ratio: 0.23
+- role: decision
+  purpose: 给出可操作的选择提示
+  duration_ratio: 0.17

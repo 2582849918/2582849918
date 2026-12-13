@@ -1,0 +1,21 @@
+version: '5.0'
+structure_id: sensory_impact
+name: 感官冲击
+select_when: 一处可见或可听的细节足以引发兴趣
+avoid: 动作依据不足时改用外观揭晓
+beats:
+- role: signal
+  purpose: 先给一个声音或局部线索
+  duration_ratio: 0.13
+- role: identify
+  purpose: 明确线索来自谁
+  duration_ratio: 0.19
+- role: proof
+  purpose: 完整展示一次感官变化
+  duration_ratio: 0.25
+- role: observe
+  purpose: 换一个角度或情境看清结果
+  duration_ratio: 0.23
+- role: echo
+  purpose: 把感官线索变为识别标记
+  duration_ratio: 0.2

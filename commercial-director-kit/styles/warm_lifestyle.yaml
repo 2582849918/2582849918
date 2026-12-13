@@ -1,0 +1,12 @@
+version: '5.0'
+style_id: warm_lifestyle
+name: 温暖日常
+suitable_for: 家庭、社区、休息时刻
+palette: 浅木、米灰与实际环境点色
+light: 窗边侧光，暖灯只染背景
+material: 人物和物体保留接触影，反光不过白
+composition: 先交代同处一室的关系，再靠近动作
+sound: 房间底声持续，琴音在对白后进入
+typography: 短句放在墙面或桌面空处
+avoid: 不以滤镜假造时间变化或体验效果
+voice_chars_per_sec: 3.8

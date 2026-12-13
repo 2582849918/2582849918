@@ -1,0 +1,12 @@
+version: '5.0'
+style_id: beauty_dewy_clean
+name: 透明边界
+suitable_for: 精华、凝露、成分说明
+palette: 亮白、雾蓝，背景边缘可用极淡冷色
+light: 中性大柔光打正面，侧逆细光只勾液缘，两侧黑卡收玻璃边
+material: 透明看折射，乳液看堆积，粉体看细纹，试色以5500K参考白光对样
+composition: 一条弧线由滴尖接瓶肩，底板水平，反射不压字
+sound: 疏落高音与留白交替，真实落点优先
+typography: 深灰细黑体落在亮底，单行淡入
+avoid: 不为无水产品添加水珠，不以透明暗示功效
+voice_chars_per_sec: 3.7

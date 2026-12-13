@@ -1,0 +1,12 @@
+version: '5.0'
+style_id: beauty_trendy_pop
+name: 一笔一色
+suitable_for: 新品彩妆、色号展示、单图包装
+palette: 中性观察底，后景只选一个品牌对比色
+light: 试色区以5500K参考中性白光和灰卡对照，彩色反光板远离样色
+material: 口红看膏面，粉饼看压纹，外壳反光与样色分开控制
+composition: 笔触横向展开，停住读色号，再回正面，单图只用纸带
+sound: 干鼓配刷声或折纸声，辨色段节拍减半
+typography: 色号与试样就近配对，禁止字压色块
+avoid: 不以包装猜膏色，不跨光源拼试色，不额外加闪粉
+voice_chars_per_sec: 3.9

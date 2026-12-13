@@ -1,0 +1,21 @@
+version: '5.0'
+structure_id: testimonial
+name: 人物口述
+select_when: 有明确来源的采访原话或授权体验
+avoid: 无原话改观察式问答，删除第一人称背书
+beats:
+- role: question
+  purpose: 从本人疑问或叙述切入
+  duration_ratio: 0.15
+- role: context
+  purpose: 交代对象与条件
+  duration_ratio: 0.2
+- role: evidence
+  purpose: 用真实动作支撑原话
+  duration_ratio: 0.25
+- role: answer
+  purpose: 保留限定条件与本人回答
+  duration_ratio: 0.23
+- role: close
+  purpose: 以可复核的细节结束
+  duration_ratio: 0.17

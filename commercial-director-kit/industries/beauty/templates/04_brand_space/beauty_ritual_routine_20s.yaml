@@ -1,0 +1,89 @@
+version: '5.0'
+structure_id: lifestyle
+template_id: beauty_ritual_routine_20s
+name: 每天这一格｜日常仪式（20秒）
+industry: beauty
+viewer_moment: 想把产品和熟悉的生活时刻联系起来
+communication_goal: 让镜边空格成为固定归位动作
+select_when: 想让产品和固定生活时刻绑定，有使用说明或场景意图
+if_missing: 未核早晚用法只拍归置，日夜选一个时间。无依据不编步骤、剂量或搭配
+creative_motif: 镜边一小格从空到满，布帘声标记一天中的同一刻
+copy_example: 这一格，留给你。
+short_edit: 先删额外道具，保留空格与归位
+total_duration_sec: 20.0
+default_aspect_ratio: '9:16'
+recommended_styles:
+- beauty_soft_editorial
+- beauty_luxury_gloss
+pacing_curve: 时间线索 → 找到单品 → 一个熟悉动作 → 让动作落定 → 留下这个时刻
+shots:
+- shot_id: 1
+  time_range: 0.0–3.5 秒
+  duration_sec: 3.5
+  narrative_goal: 时间线索
+  material_slot: 创作梳妆台
+  camera_movement: 中景固定
+  visual_guidance: 帘影离开镜边一格，露出一个空位
+  lighting_and_texture: 晨间斜窗光或晚间壁灯，二选一
+  sfx_cue: 帘环滑动，保留室内声
+  vo_max_chars: 7
+  overlay_text_slot: 时间短语
+  transition: 光停处切近
+  alternative: 换成纯色墙面的影子
+  beat: moment
+- shot_id: 2
+  time_range: 3.5–7.5 秒
+  duration_sec: 4.0
+  narrative_goal: 找到单品
+  material_slot: 包装正面
+  camera_movement: 正面缓拉
+  visual_guidance: 画面从正面标志退到桌边，商品与空格相邻
+  lighting_and_texture: 产品中性补光，桌面保留时段色
+  sfx_cue: 三音轻琴进入
+  vo_max_chars: 9
+  overlay_text_slot: 品名
+  transition: 顺着瓶盖切手边
+  alternative: 不露镜中背面
+  beat: presence
+- shot_id: 3
+  time_range: 7.5–11.5 秒
+  duration_sec: 4.0
+  narrative_goal: 一个熟悉动作
+  material_slot: 授权日常实拍
+  camera_movement: 手部近景固定
+  visual_guidance: 按证实方法完成一次取用，其他步骤留在画外
+  lighting_and_texture: 手和包装分出层次
+  sfx_cue: 一次取用原声盖过琴音
+  vo_max_chars: 7
+  overlay_text_slot: null
+  transition: 手离开时切空格
+  alternative: 未核用法改为手取走闭合商品，无人切桌面纸影
+  beat: ritual
+- shot_id: 4
+  time_range: 11.5–16.0 秒
+  duration_sec: 4.5
+  narrative_goal: 让动作落定
+  material_slot: 桌面与实拍
+  camera_movement: 略俯中景固定
+  visual_guidance: 手将闭合的同款放回原格，标签对齐镜边
+  lighting_and_texture: 保持开场光向与影长
+  sfx_cue: 一声轻放，三音再起
+  vo_max_chars: 9
+  overlay_text_slot: 日常一句话
+  transition: 按格线切定版
+  alternative: 无动作以空格与置入后静物对切
+  beat: change
+- shot_id: 5
+  time_range: 16.0–20.0 秒
+  duration_sec: 4.0
+  narrative_goal: 留下这个时刻
+  material_slot: 包装正面
+  camera_movement: 平视固定
+  visual_guidance: 空位被填满，帘影停在产品边缘，正面完整
+  lighting_and_texture: 壁灯或窗光与首镜相同
+  sfx_cue: 帘环尾音与最后琴音重叠
+  vo_max_chars: 6
+  overlay_text_slot: 品牌短句
+  transition: 静止收束
+  alternative: 用原有直线影框住商品
+  beat: memory

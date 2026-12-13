@@ -1,0 +1,12 @@
+version: '5.0'
+style_id: daylight_desk
+name: 窗边的日常
+suitable_for: 办公室、桌面解说、礼盒分享
+palette: 浅木、雾灰和品牌点色，减少道具种类
+light: 固定左窗大柔光，白纸回填，保留接触影
+material: 实拍光向优先，纸面能看见纤维，手背保留纹理
+composition: 桌边做轴线，俯视交代关系，正视认品，同一侧入手
+sound: 键盘、纸张或瓷碟选一件做主节拍，说话时只留底声
+typography: 便签式短句对齐桌边，避免挡手
+avoid: 不把日常演绎说成真实顾客证言
+voice_chars_per_sec: 4.0

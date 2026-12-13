@@ -1,0 +1,89 @@
+version: '5.0'
+structure_id: reveal
+template_id: beauty_giftbox_unbox_20s
+name: 开盒前的一秒｜赠礼仪式（20秒）
+industry: beauty
+viewer_moment: 送礼时在意打开那一刻的主角
+communication_goal: 从包装工艺到主品，明确一处注视点
+select_when: 主打礼赠、包材细节或套组主次，至少有礼盒正面
+if_missing: 无内景只拍闭盒递礼，按已证实清单展示，不把背景道具写成随赠
+creative_motif: 先让光沿盒盖走一遍，再用同一条光指向主品
+copy_example: 慢一点，打开。
+short_edit: 留盒面与主品，删手部等待
+total_duration_sec: 20.0
+default_aspect_ratio: '9:16'
+recommended_styles:
+- beauty_luxury_gloss
+- beauty_soft_editorial
+pacing_curve: 期待开启 → 交代礼物 → 留给开盒声 → 看清主次 → 收礼人视角
+shots:
+- shot_id: 1
+  time_range: 0.0–3.5 秒
+  duration_sec: 3.5
+  narrative_goal: 期待开启
+  material_slot: 礼盒表面
+  camera_movement: 微距横移
+  visual_guidance: 沿压纹或印花移到盖边，边缘刚好出画
+  lighting_and_texture: 低侧光带出纸质起伏
+  sfx_cue: 纸面轻擦，弦乐延后
+  vo_max_chars: 6
+  overlay_text_slot: null
+  transition: 沿盖边接全貌
+  alternative: 无细节改用几何盒角与灯影
+  beat: clue
+- shot_id: 2
+  time_range: 3.5–7.5 秒
+  duration_sec: 4.0
+  narrative_goal: 交代礼物
+  material_slot: 闭盒正面
+  camera_movement: 正俯慢退
+  visual_guidance: 盒面完整，指尖在盖外停一拍，读清品牌
+  lighting_and_texture: 亮线留在字标外
+  sfx_cue: 低音与手停同步
+  vo_max_chars: 8
+  overlay_text_slot: 系列名
+  transition: 保持位置切开启
+  alternative: 无人时由一束光代替指尖
+  beat: identify
+- shot_id: 3
+  time_range: 7.5–11.5 秒
+  duration_sec: 4.0
+  narrative_goal: 留给开盒声
+  material_slot: 真实开盒视频
+  camera_movement: 中近景固定
+  visual_guidance: 按实拍方向打开，内托完整后再停半秒
+  lighting_and_texture: 柔光填补盖下暗部
+  sfx_cue: 音乐停，收真实开合声
+  vo_max_chars: 0
+  overlay_text_slot: null
+  transition: 开到位切主品
+  alternative: 两图直接切开闭状态，只有闭盒则移窗影配弦音
+  beat: unfold
+- shot_id: 4
+  time_range: 11.5–16.0 秒
+  duration_sec: 4.5
+  narrative_goal: 看清主次
+  material_slot: 内托与单品
+  camera_movement: 略俯近景缓推
+  visual_guidance: 从套组关系推到主品，旁侧单件保持原始位置
+  lighting_and_texture: 窄光落主品肩部，色彩中性
+  sfx_cue: 一记高音后报主品
+  vo_max_chars: 9
+  overlay_text_slot: 主品全名
+  transition: 主品标志接盒面标志
+  alternative: 闭盒版只推品牌工艺与系列名
+  beat: meaning
+- shot_id: 5
+  time_range: 16.0–20.0 秒
+  duration_sec: 4.0
+  narrative_goal: 收礼人视角
+  material_slot: 完整礼盒
+  camera_movement: 平视固定
+  visual_guidance: 独立闭盒陈列，光线停在开场印花，旁边留一句祝福
+  lighting_and_texture: 延续盒面明暗方向
+  sfx_cue: 开头纸声轻回，和弦收住
+  vo_max_chars: 7
+  overlay_text_slot: 祝福和品牌
+  transition: 静止留祝福
+  alternative: 平面素材用俯视闭盒
+  beat: resolve

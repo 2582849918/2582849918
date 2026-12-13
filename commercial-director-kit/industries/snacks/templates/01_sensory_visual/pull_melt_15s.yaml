@@ -1,0 +1,89 @@
+version: '5.0'
+structure_id: sensory_impact
+template_id: pull_melt_15s
+name: 分开的那一刻｜夹心层次（15秒）
+industry: snacks
+viewer_moment: 想看里面到底是什么
+communication_goal: 内馅与外层同时在一个焦面上
+select_when: 需要说明外层和内馅关系，至少有切面图
+if_missing: 只见包装转 pop_explode_15s。确认能拉丝才可沿丝拍，固态馅保留边界
+creative_motif: 从缝隙看见内层，最后两半构成品牌字区
+copy_example: 中间，留给你。
+short_edit: 把分离和看切面并作一镜，不剪掉分离终点
+total_duration_sec: 15.0
+default_aspect_ratio: '9:16'
+recommended_styles:
+- warm_appetizing_night
+- high_key_studio
+pacing_curve: 留一道缝 → 交代品名 → 动作兑现 → 看清里外 → 留住中间
+shots:
+- shot_id: 1
+  time_range: 0.0–2.5 秒
+  duration_sec: 2.5
+  narrative_goal: 留一道缝
+  material_slot: 切面或掰开原片
+  camera_movement: 贴近侧面固定
+  visual_guidance: 两半之间露出一线内馅，先让外壳边缘挡住大部分切面
+  lighting_and_texture: 侧光分出外壳厚度
+  sfx_cue: 轻碰后停顿
+  vo_max_chars: 0
+  overlay_text_slot: null
+  transition: 暗缝接包装色带
+  alternative: 单张切面只做局部裁切
+  beat: signal
+- shot_id: 2
+  time_range: 2.5–5.5 秒
+  duration_sec: 3.0
+  narrative_goal: 交代品名
+  material_slot: 包装正面
+  camera_movement: 正面缓拉
+  visual_guidance: 让品名从两片前景之间露出，前景停在画外两侧
+  lighting_and_texture: 柔光扫平正面，前景压暗
+  sfx_cue: 低音弦拨两下
+  vo_max_chars: 7
+  overlay_text_slot: 夹心品名
+  transition: 顺品名基线切横断面
+  alternative: 用两张色纸替前景
+  beat: identify
+- shot_id: 3
+  time_range: 5.5–9.0 秒
+  duration_sec: 3.5
+  narrative_goal: 动作兑现
+  material_slot: 同款分离实拍
+  camera_movement: 极近景固定
+  visual_guidance: 两端等速分开，按实拍停在馅线将断未断处，保留真实垂坠方向
+  lighting_and_texture: 窄边光描曲面，不改内馅色
+  sfx_cue: 音乐抽离，保留分离原声
+  vo_max_chars: 0
+  overlay_text_slot: null
+  transition: 在动作终点切正视
+  alternative: 固态或静图平移看截面，取消拉丝声
+  beat: proof
+- shot_id: 4
+  time_range: 9.0–12.0 秒
+  duration_sec: 3.0
+  narrative_goal: 看清里外
+  material_slot: 切面图
+  camera_movement: 正视近景微推
+  visual_guidance: 外层、过渡层与中心在同一焦面，按实际层数留一处对比
+  lighting_and_texture: 大柔光，阴影保留层次
+  sfx_cue: 短弦应答，留出口播
+  vo_max_chars: 8
+  overlay_text_slot: 已核实馅料名
+  transition: 顺着两半间距切定版
+  alternative: 层次不清只展示整体形状
+  beat: observe
+- shot_id: 5
+  time_range: 12.0–15.0 秒
+  duration_sec: 3.0
+  narrative_goal: 留住中间
+  material_slot: 包装与切面
+  camera_movement: 正面固定
+  visual_guidance: 包装在中，两半分置下缘，中央竖缝正对品牌
+  lighting_and_texture: 轮廓亮于桌面
+  sfx_cue: 合成一个和弦后收掉
+  vo_max_chars: 6
+  overlay_text_slot: 品牌短句
+  transition: 静止结束
+  alternative: 仅包装置中色纸合拢
+  beat: echo

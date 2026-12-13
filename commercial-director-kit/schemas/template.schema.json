@@ -1,0 +1,245 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "导演分镜模板",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "template_id",
+    "industry",
+    "name",
+    "viewer_moment",
+    "communication_goal",
+    "select_when",
+    "if_missing",
+    "creative_motif",
+    "pacing_curve",
+    "total_duration_sec",
+    "default_aspect_ratio",
+    "recommended_styles",
+    "shots"
+  ],
+  "properties": {
+    "version": {
+      "const": "5.0"
+    },
+    "template_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*$"
+    },
+    "industry": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*$"
+    },
+    "structure_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*$"
+    },
+    "name": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "viewer_moment": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "communication_goal": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "select_when": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "if_missing": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "creative_motif": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "copy_example": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "short_edit": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "pacing_curve": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "total_duration_sec": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "default_aspect_ratio": {
+      "type": "string",
+      "pattern": "^[1-9][0-9]*:[1-9][0-9]*$"
+    },
+    "recommended_styles": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_]*$"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "shots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "shot_id",
+          "time_range",
+          "duration_sec",
+          "narrative_goal",
+          "material_slot",
+          "camera_movement",
+          "visual_guidance",
+          "lighting_and_texture",
+          "sfx_cue",
+          "vo_max_chars",
+          "overlay_text_slot",
+          "transition",
+          "alternative"
+        ],
+        "properties": {
+          "shot_id": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "beat": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$"
+          },
+          "time_range": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "duration_sec": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "narrative_goal": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "material_slot": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "camera_movement": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "visual_guidance": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "lighting_and_texture": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "sfx_cue": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "vo_max_chars": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "overlay_text_slot": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "transition": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "alternative": {
+            "type": "string",
+            "pattern": "\\S"
+          }
+        }
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    }
+  },
+  "$defs": {
+    "structure": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "version",
+        "structure_id",
+        "name",
+        "select_when",
+        "avoid",
+        "beats"
+      ],
+      "properties": {
+        "version": {
+          "const": "5.0"
+        },
+        "structure_id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]*$"
+        },
+        "name": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "select_when": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "avoid": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "beats": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "role",
+              "purpose",
+              "duration_ratio"
+            ],
+            "properties": {
+              "role": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_]*$"
+              },
+              "purpose": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "duration_ratio": {
+                "type": "number",
+                "exclusiveMinimum": 0,
+                "maximum": 1
+              }
+            }
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,103 @@
+version: '5.0'
+structure_id: reveal
+template_id: pop_explode_15s
+name: 让包装打拍子｜单图上新（15秒）
+industry: snacks
+viewer_moment: 能在一排同类中认出这袋
+communication_goal: 包装特有图形三次出现
+select_when: 只需商品正面，适合强化字标、配色和上新记忆
+if_missing: 无上新证明就只做认款。展示一件商品，避免数量误读
+creative_motif: 从包装提取一个形状，重复三拍再拼回原位
+copy_example: 就认这个角。
+short_edit: 去掉第二轮扩散，保留图形与实物的对应
+total_duration_sec: 15.0
+default_aspect_ratio: '9:16'
+recommended_styles:
+- trendy_pop_commercial
+- high_key_studio
+pacing_curve: 切一角 → 第二拍亮品 → 第三拍扩散 → 看清区别 → 拍子回收 → 记住这一款
+shots:
+- shot_id: 1
+  time_range: 0.0–1.8 秒
+  duration_sec: 1.8
+  narrative_goal: 切一角
+  material_slot: 包装局部
+  camera_movement: 极近景固定
+  visual_guidance: 只露印花的弧边，一块同色纸从边界弹出
+  lighting_and_texture: 边沿一道薄影
+  sfx_cue: 鼓前一记弹指
+  vo_max_chars: 0
+  overlay_text_slot: null
+  transition: 弧线对位切大
+  alternative: 用外框角替印花
+  beat: clue
+- shot_id: 2
+  time_range: 1.8–3.8 秒
+  duration_sec: 2.0
+  narrative_goal: 第二拍亮品
+  material_slot: 包装正面
+  camera_movement: 正面固定
+  visual_guidance: 色纸退到两旁，包装全貌在中心停稳
+  lighting_and_texture: 正面均匀，纸影落后方
+  sfx_cue: 低鼓一下
+  vo_max_chars: 4
+  overlay_text_slot: 品名
+  transition: 拍尾切局部
+  alternative: 图案少就靠明暗分区
+  beat: identify
+- shot_id: 3
+  time_range: 3.8–6.0 秒
+  duration_sec: 2.2
+  narrative_goal: 第三拍扩散
+  material_slot: 创作纸景
+  camera_movement: 俯视固定
+  visual_guidance: 三个同形剪纸依次向外跳开，中心留下包装轮廓
+  lighting_and_texture: 纸层之间留短阴影
+  sfx_cue: 三声长短不一的木拍
+  vo_max_chars: 0
+  overlay_text_slot: null
+  transition: 空轮廓切回实物
+  alternative: 只取包装主色做色块
+  beat: unfold
+- shot_id: 4
+  time_range: 6.0–9.0 秒
+  duration_sec: 3.0
+  narrative_goal: 看清区别
+  material_slot: 包装正面
+  camera_movement: 近景缓推
+  visual_guidance: 沿空轮廓看进正面，停在和同系列区分最大的口味区
+  lighting_and_texture: 色光仅在后景
+  sfx_cue: 低音收住，腾出口播
+  vo_max_chars: 6
+  overlay_text_slot: 口味或系列名
+  transition: 按图形方向切
+  alternative: 无口味就指向品牌图形
+  beat: meaning
+- shot_id: 5
+  time_range: 9.0–12.0 秒
+  duration_sec: 3.0
+  narrative_goal: 拍子回收
+  material_slot: 包装与纸景
+  camera_movement: 正视固定
+  visual_guidance: 三片纸倒序归位，在包装外围拼成边框，正面始终完整
+  lighting_and_texture: 收窄背景影子
+  sfx_cue: 三声由远到近
+  vo_max_chars: 6
+  overlay_text_slot: null
+  transition: 最后一声接整版
+  alternative: 色块退到左右两侧
+  beat: meaning
+- shot_id: 6
+  time_range: 12.0–15.0 秒
+  duration_sec: 3.0
+  narrative_goal: 记住这一款
+  material_slot: 包装正面
+  camera_movement: 正面固定
+  visual_guidance: 边框停住，只留单件包装与一句话
+  lighting_and_texture: 字区纯色，商标清楚
+  sfx_cue: 弹指呼应开头，留半秒
+  vo_max_chars: 5
+  overlay_text_slot: 品牌识别句
+  transition: 静止结束
+  alternative: 无文案只保留原标
+  beat: resolve

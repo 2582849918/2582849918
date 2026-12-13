@@ -1,0 +1,89 @@
+version: '5.0'
+structure_id: problem_solution
+template_id: beauty_pain_solution_20s
+name: 出门前的选择｜场景答疑（20秒）
+industry: beauty
+viewer_moment: 匆忙出门前想知道怎样取用
+communication_goal: 一次完整动作回答一个使用问题
+select_when: 用户在意取用、妆前步骤或质地，有对应展示资料
+if_missing: 不制造皮肤焦虑，不做前后疗效对比。证据不足改成询问包装形式
+creative_motif: 梳妆台上一个空位，结尾由用户选中的产品填上
+copy_example: 怎么取？看这里。
+short_edit: 删掉镜前环境铺垫，保留问题、操作与结论
+total_duration_sec: 20.0
+default_aspect_ratio: '9:16'
+recommended_styles:
+- beauty_soft_editorial
+- beauty_dewy_clean
+pacing_curve: 真实犹豫 → 给候选 → 拿证据回答 → 让人自己判断 → 放回日常
+shots:
+- shot_id: 1
+  time_range: 0.0–3.0 秒
+  duration_sec: 3.0
+  narrative_goal: 真实犹豫
+  material_slot: 情境创作
+  camera_movement: 镜前中景固定
+  visual_guidance: 出门前手停在化妆包边，桌面留一个空位，问今天怎么选
+  lighting_and_texture: 窗侧柔光，肤质如实保留
+  sfx_cue: 拉链停下，短问入场
+  vo_max_chars: 9
+  overlay_text_slot: 一个具体问题
+  transition: 沿视线切桌面
+  alternative: 无人用空位与画外问句
+  beat: question
+- shot_id: 2
+  time_range: 3.0–7.0 秒
+  duration_sec: 4.0
+  narrative_goal: 给候选
+  material_slot: 正面包装
+  camera_movement: 近景缓推
+  visual_guidance: 单品在空位旁，停在能辨认取用结构与名称的位置
+  lighting_and_texture: 盖边与背景分开
+  sfx_cue: 一声轻拨接品名
+  vo_max_chars: 10
+  overlay_text_slot: 品名
+  transition: 按瓶口位置切
+  alternative: 结构不明改问外观识别
+  beat: subject
+- shot_id: 3
+  time_range: 7.0–11.5 秒
+  duration_sec: 4.5
+  narrative_goal: 拿证据回答
+  material_slot: 取用实拍
+  camera_movement: 手部特写固定
+  visual_guidance: 完成一次真实开启或按压，停在料体刚出现的状态
+  lighting_and_texture: 指尖与料体同焦，避免过白
+  sfx_cue: 动作原声优先
+  vo_max_chars: 8
+  overlay_text_slot: null
+  transition: 动作停住切观察面
+  alternative: 只看可证实盖型，取消取料声
+  beat: demonstrate
+- shot_id: 4
+  time_range: 11.5–16.0 秒
+  duration_sec: 4.5
+  narrative_goal: 让人自己判断
+  material_slot: 实物细节与获准说明
+  camera_movement: 俯视近景固定
+  visual_guidance: 保持同一份取样，展示表面轻推后的实际形态，不切肤质变化
+  lighting_and_texture: 中性柔光保持底色
+  sfx_cue: 答复聚焦一个可见差别
+  vo_max_chars: 10
+  overlay_text_slot: 核准使用提示
+  transition: 按手离开方向切
+  alternative: 用包装与标签细节回答，不写肤感
+  beat: interpret
+- shot_id: 5
+  time_range: 16.0–20.0 秒
+  duration_sec: 4.0
+  narrative_goal: 放回日常
+  material_slot: 商品正面与桌面
+  camera_movement: 镜前中景固定
+  visual_guidance: 商品占据开场空位，包置于后景，品牌正对
+  lighting_and_texture: 复用开场光位
+  sfx_cue: 拉链声落定，尾句结束
+  vo_max_chars: 8
+  overlay_text_slot: 场景选择句
+  transition: 定版停稳
+  alternative: 无人保持桌面静物
+  beat: decision

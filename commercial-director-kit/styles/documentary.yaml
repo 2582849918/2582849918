@@ -1,0 +1,12 @@
+version: '5.0'
+style_id: documentary
+name: 现场纪实
+suitable_for: 访谈、手艺、真实过程
+palette: 以原片白平衡与现场色为基准
+light: 尊重现场光位，暗处保留真实层次
+material: 保留手部纹理、物件磨损和环境痕迹
+composition: 先给人物与现场关系，再跟一项动作
+sound: 同期声和换气优先，音乐只跨段衔接
+typography: 人物名和身份一行简注
+avoid: 不虚构原话与因果，不混入无关现场
+voice_chars_per_sec: 4.0

@@ -1,0 +1,12 @@
+version: '5.0'
+style_id: beauty_soft_editorial
+name: 窗边观察
+suitable_for: 真实体验、护肤日常、礼赠
+palette: 米白织物、灰木，彩色只作后景小块
+light: 单侧窗柔光，遮断杂色反射，试色改5500K参考中性白光
+material: 保留皮肤细纹和料体原色，白瓶用灰背景分边
+composition: 手部和台面保持同向，主体清晰，帘影仅在后景
+sound: 房间声先行，小段钢琴让位于对白与触碰声
+typography: 短句靠干净一侧，肤色区域不叠字
+avoid: 不磨掉纹理，不用冷暖变化制造使用前后差
+voice_chars_per_sec: 3.8

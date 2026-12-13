@@ -1,0 +1,12 @@
+version: '5.0'
+style_id: trendy_pop
+name: 图形节拍
+suitable_for: 年轻化传播、上新、节庆
+palette: 识别色、对比色和留白各一处
+light: 主体中性，硬影只给图形
+material: 纸面或平面图形与真实主体可区分
+composition: 切角和色块交替，最后回到主体
+sound: 短鼓点与停拍配对，留一整拍读字
+typography: 粗体短句与动作错开
+avoid: 不靠无规律闪切堆节奏
+voice_chars_per_sec: 4.0

@@ -1,0 +1,89 @@
+version: '5.0'
+structure_id: lifestyle
+template_id: office_relief_15s
+name: 空一拍｜工位小休（15秒）
+industry: snacks
+viewer_moment: 在连续工作中给自己留一点间隙
+communication_goal: 用空拍标记休息时刻
+select_when: 想把单品放进工作间歇，包装正面即可
+if_missing: 无人物用桌面物件叙事，不暗示提神或改善工作表现
+creative_motif: 敲键节拍缺了一拍，袋声填上，结尾回到空格键
+copy_example: 空一格，歇一会。
+short_edit: 键声直接接商品，合并环境与定版
+total_duration_sec: 15.0
+default_aspect_ratio: '9:16'
+recommended_styles:
+- daylight_desk
+- high_key_studio
+pacing_curve: 日常循环 → 桌边的选择 → 暂停动作 → 这一刻空出来 → 回到空格
+shots:
+- shot_id: 1
+  time_range: 0.0–2.5 秒
+  duration_sec: 2.5
+  narrative_goal: 日常循环
+  material_slot: 创作工位
+  camera_movement: 俯视局部固定
+  visual_guidance: 光标跳动，手指连敲三次，第四次停在空格键上方
+  lighting_and_texture: 侧窗光，屏幕无工作信息
+  sfx_cue: 三次键声，第四拍留空
+  vo_max_chars: 6
+  overlay_text_slot: 时间提示
+  transition: 空拍切到桌边
+  alternative: 无人就拍光标与键盘
+  beat: moment
+- shot_id: 2
+  time_range: 2.5–5.5 秒
+  duration_sec: 3.0
+  narrative_goal: 桌边的选择
+  material_slot: 包装正面
+  camera_movement: 中近景向右移
+  visual_guidance: 沿键盘长边移到桌面另一侧，整袋正对镜头
+  lighting_and_texture: 桌面柔灰，袋面不反屏幕
+  sfx_cue: 轻拨弦补上第四拍
+  vo_max_chars: 7
+  overlay_text_slot: 品名
+  transition: 包装上沿接细节
+  alternative: 无桌景时用键盘形状纸景
+  beat: presence
+- shot_id: 3
+  time_range: 5.5–9.0 秒
+  duration_sec: 3.5
+  narrative_goal: 暂停动作
+  material_slot: 真实开袋或取用
+  camera_movement: 近景固定
+  visual_guidance: 手指从缺口向外撕，停在封边分离处
+  lighting_and_texture: 侧光勾出折痕
+  sfx_cue: 音乐停，保留真实袋声
+  vo_max_chars: 0
+  overlay_text_slot: null
+  transition: 松手切宽景
+  alternative: 静图改成焦点从键盘转到密封包装，用一次键声
+  beat: ritual
+- shot_id: 4
+  time_range: 9.0–12.0 秒
+  duration_sec: 3.0
+  narrative_goal: 这一刻空出来
+  material_slot: 工位与商品
+  camera_movement: 侧面中景固定
+  visual_guidance: 椅背退开，桌上键盘和商品之间空出一块光区
+  lighting_and_texture: 窗影缓缓后移
+  sfx_cue: 房间底声和一声椅轮轻响
+  vo_max_chars: 8
+  overlay_text_slot: 一句休息邀请
+  transition: 光区接定版
+  alternative: 无人时把空白便签推到一侧
+  beat: change
+- shot_id: 5
+  time_range: 12.0–15.0 秒
+  duration_sec: 3.0
+  narrative_goal: 回到空格
+  material_slot: 包装正面
+  camera_movement: 正视固定
+  visual_guidance: 独立陈列，长条空格键形字区落在商品上方
+  lighting_and_texture: 商品原色，文字区无影
+  sfx_cue: 三键一拨弦收束
+  vo_max_chars: 7
+  overlay_text_slot: 品牌与邀请
+  transition: 留住完整正面
+  alternative: 无花字用长条窗影
+  beat: memory

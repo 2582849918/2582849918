@@ -1,0 +1,21 @@
+version: '5.0'
+structure_id: lifestyle
+name: 生活方式
+select_when: 用一天中的一个时刻建立联想
+avoid: 不让生活情境替代功能证明
+beats:
+- role: moment
+  purpose: 一处环境线索交代时间
+  duration_ratio: 0.17
+- role: presence
+  purpose: 让核心主体自然出现
+  duration_ratio: 0.19
+- role: ritual
+  purpose: 一次熟悉的小动作
+  duration_ratio: 0.24
+- role: change
+  purpose: 节拍或空间发生变化
+  duration_ratio: 0.22
+- role: memory
+  purpose: 用开场线索留下记忆
+  duration_ratio: 0.18

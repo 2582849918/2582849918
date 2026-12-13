@@ -1,0 +1,12 @@
+version: '5.0'
+style_id: oriental_poetic
+name: 东方诗意
+suitable_for: 人文空间、节令、工艺
+palette: 低饱和墨灰搭配当地真实色彩
+light: 用门窗侧光或阴晴变化分远近
+material: 木石和纸面各留一处可见细节
+composition: 借门框、倒影或空白建立层次
+sound: 用水声或脚步声起句，留静再入单音
+typography: 短句与景物错位，横竖排按实际版面
+avoid: 不以泛化符号替代地域事实
+voice_chars_per_sec: 3.2

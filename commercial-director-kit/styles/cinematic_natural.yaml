@@ -1,0 +1,12 @@
+version: '5.0'
+style_id: cinematic_natural
+name: 自然光叙事
+suitable_for: 目的地、空间、人物短片
+palette: 从环境提取两种相邻色
+light: 保留现场太阳方位，人物面部轻补
+material: 区分前景表面和远景空气层次
+composition: 让前景引向一处可确认的地标
+sound: 先听现场风声，再进疏落弦音
+typography: 小字沿画面自然边界排列
+avoid: 不统一套日落色，不改变时段
+voice_chars_per_sec: 3.6

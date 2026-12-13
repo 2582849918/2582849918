@@ -1,0 +1,35 @@
+version: '5.0'
+industry_id: beauty
+name: 美妆
+aliases: []
+subjects:
+- 护肤
+- 彩妆
+- 香氛
+- 美妆礼盒
+marketing_goals:
+- 质地展示
+- 色号辨识
+- 使用答疑
+- 品牌记忆
+recommended_durations_sec:
+- 15
+- 20
+- 30
+recommended_structures:
+- lifestyle
+- problem_solution
+- reveal
+- sensory_impact
+- testimonial
+recommended_styles:
+- luxury_minimal
+- cinematic_natural
+- documentary
+- trendy_pop
+defaults:
+  aspect_ratio: '9:16'
+  voiceover_chars_per_sec: 3.6
+industry_skill: SKILL.md
+validation_rules: rules.yaml
+demo_example: examples/beauty.md

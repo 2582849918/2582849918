@@ -1,0 +1,12 @@
+version: '5.0'
+style_id: trendy_pop_commercial
+name: 纸片打拍子
+suitable_for: 上新、图形记忆、微缩创意
+palette: 取包装主色和一个反差色，另留一块白
+light: 正面均匀照明，左上硬光只投纸景短影
+material: 亮膜袋边保持连续，哑盒只勾边，剪纸不伪装成食品
+composition: 正面居中，纸片沿图形方向出入，第三拍收回
+sound: 弹指、木拍、短低音三者轮换，留整拍读品名
+typography: 粗体单行，错开包装字标，定版不跳字
+avoid: 不复制商品暗示数量，不画未经证实的配料
+voice_chars_per_sec: 4.2

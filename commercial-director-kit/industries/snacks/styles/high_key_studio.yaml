@@ -1,0 +1,12 @@
+version: '5.0'
+style_id: high_key_studio
+name: 白棚里的断面
+suitable_for: 脆片、配料、微缩纸景
+palette: 暖白底、浅灰台，辅色从包装取一小块
+light: 左后小面积侧光压低角度，右前白卡补暗面
+material: 亮膜避开正面白斑，断口侧光留孔隙，深色食品提暗部不漂白
+composition: 低台面一条水平线，局部斜纹接全貌
+sound: 先听动作再进轻打击，保留落屑余音
+typography: 字在台面上方，用深色短标题
+avoid: 明亮不等于过曝，不替食品加油亮
+voice_chars_per_sec: 4.0

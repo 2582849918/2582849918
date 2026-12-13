@@ -1,0 +1,21 @@
+version: '5.0'
+structure_id: reveal
+name: 悬念揭晓
+select_when: 外形或独特线索可从局部过渡到全貌
+avoid: 早期线索必须和最后答案有实际联系
+beats:
+- role: clue
+  purpose: 只给一个局部
+  duration_ratio: 0.14
+- role: identify
+  purpose: 识别主体与线索来源
+  duration_ratio: 0.18
+- role: unfold
+  purpose: 让细节进一步展开
+  duration_ratio: 0.24
+- role: meaning
+  purpose: 展示这一细节为何值得记住
+  duration_ratio: 0.24
+- role: resolve
+  purpose: 回收形状或声音
+  duration_ratio: 0.2
